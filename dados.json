@@ -1,0 +1,327 @@
+{
+ "atualizado": "2026-12-22",
+ "periodo": {
+  "de": "2026-11-22",
+  "ate": "2026-12-21"
+ },
+ "contato": {
+  "whatsapp": "5511964687795",
+  "whatsapp_texto": "(11) 96468-7795",
+  "email": "alinepaivadecora@hotmail.com",
+  "mensagem": "Oi, Aline! Vi o seu mídia kit e quero conversar sobre uma parceria.\n\nMinha marca: \nIdeia ou proposta: "
+ },
+ "fotos": {
+  "capa": "fotos/inicio.jpg",
+  "sobre": "fotos/sou-aline.jpg",
+  "parceria": "fotos/trabalho.jpg",
+  "contato": "fotos/conversa.jpg"
+ },
+ "redes": {
+  "instagram": {
+   "url": "https://www.instagram.com/alinepaivadecora/",
+   "perfil": "@alinepaivadecora",
+   "seguidores": 152855,
+   "mes": {
+    "ganho": 5208,
+    "visualizacoes": 2041471,
+    "alcance": 875166,
+    "alcance_nota": "de alcance somado dos Reels",
+    "interacoes": 95084,
+    "interacoes_nota": "interações em posts e Reels",
+    "engajamento": 10.9,
+    "engajamento_nota": "de engajamento nos Reels (interações ÷ alcance)"
+   },
+   "total": {}
+  },
+  "tiktok": {
+   "url": "https://www.tiktok.com/@alinepaivadecora",
+   "perfil": "@alinepaivadecora",
+   "seguidores": 43756,
+   "mes": {
+    "ganho": 1627,
+    "visualizacoes": 384109,
+    "visualizacoes_nota": "visualizações nos vídeos do período",
+    "alcance": null,
+    "interacoes": 32849,
+    "engajamento": 8.6,
+    "engajamento_nota": "de engajamento (interações ÷ visualizações)"
+   },
+   "total": {
+    "curtidas": 1213910
+   }
+  },
+  "youtube": {
+   "url": "https://www.youtube.com/channel/UCieuM7g2TZR8M0dsAFmufpw",
+   "perfil": "Aline Paiva no YouTube",
+   "seguidores": 6840,
+   "mes": {
+    "ganho": 2650,
+    "visualizacoes": 665786,
+    "alcance": null,
+    "interacoes": null,
+    "engajamento": null
+   },
+   "total": {}
+  }
+ },
+ "publico": {
+  "mulheres": 76,
+  "homens": 24,
+  "perfil": "Mulher, de 35 a 44 anos. São Paulo é a cidade mais forte",
+  "idades": [
+   [
+    "18 a 24",
+    5.2
+   ],
+   [
+    "25 a 34",
+    25.6
+   ],
+   [
+    "35 a 44",
+    32.6
+   ],
+   [
+    "45 a 54",
+    24.4
+   ],
+   [
+    "55 a 64",
+    9.6
+   ],
+   [
+    "65 ou mais",
+    2.2
+   ]
+  ],
+  "cidades": [
+   [
+    "São Paulo",
+    8.0
+   ],
+   [
+    "Rio de Janeiro",
+    4.5
+   ],
+   [
+    "Belo Horizonte",
+    1.5
+   ],
+   [
+    "Fortaleza",
+    1.4
+   ],
+   [
+    "Curitiba",
+    1.2
+   ]
+  ]
+ },
+ "videos": [
+  {
+   "titulo": "O detalhe que faltava no meu closet",
+   "rede": "Instagram",
+   "marca": "@magazineluiza",
+   "nota": "Total mostrado no Instagram",
+   "views": 746000,
+   "data": "2026-10-15",
+   "url": "https://www.instagram.com/reel/Dehy_qhtt11/",
+   "capa": "capas/espelho.jpg"
+  },
+  {
+   "titulo": "Painel shiplap no banheiro dos pássaros",
+   "rede": "Instagram",
+   "marca": "@talatto.paineis",
+   "views": 418660,
+   "data": "2026-11-28",
+   "url": "https://www.instagram.com/reel/DgSpcc4PYQr/",
+   "capa": "capas/shiplap.jpg"
+  },
+  {
+   "titulo": "A cuba decorada com cara de casa de vó",
+   "rede": "Instagram",
+   "marca": "@shopee_br",
+   "views": 376046,
+   "data": "2026-12-09",
+   "url": "https://www.instagram.com/reel/DgvZYugBsH1/",
+   "capa": "capas/cuba.jpg"
+  },
+  {
+   "titulo": "Um porta-joias de cerâmica fria do zero",
+   "rede": "Instagram",
+   "marca": "@oficialmissstone",
+   "views": 344911,
+   "data": "2026-07-31",
+   "url": "https://www.instagram.com/reel/DbePUJipODZ/",
+   "capa": "capas/porta-joias.jpg",
+   "nicho": "Joias",
+   "icone": "diamond"
+  },
+  {
+   "titulo": "Teste do autonivelante em cima do contrapiso",
+   "rede": "Instagram",
+   "marca": "Drylevis",
+   "views": 320734,
+   "data": "2026-10-03",
+   "url": "https://www.instagram.com/reel/DeCZj3ON7dO/",
+   "capa": "capas/autonivelante.jpg"
+  }
+ ],
+ "parcerias": [
+  [
+   "Conteúdo patrocinado ou co-criado",
+   "handshake"
+  ],
+  [
+   "Reels",
+   "film-strip"
+  ],
+  [
+   "Stories",
+   "circle-dashed"
+  ],
+  [
+   "TikTok",
+   "music-note"
+  ],
+  [
+   "YouTube: vídeos longos e Shorts",
+   "play"
+  ],
+  [
+   "Unboxing e reviews",
+   "package"
+  ],
+  [
+   "Tutoriais",
+   "hammer"
+  ],
+  [
+   "Divulgação de produtos",
+   "megaphone-simple"
+  ],
+  [
+   "Cupons e links de afiliados",
+   "ticket"
+  ],
+  [
+   "Transformação de ambientes",
+   "paint-roller"
+  ]
+ ],
+ "marcas": [
+  {
+   "nome": "Shopee",
+   "logo": ""
+  },
+  {
+   "nome": "Shein",
+   "logo": ""
+  },
+  {
+   "nome": "Magalu",
+   "logo": ""
+  },
+  {
+   "nome": "Emma Colchões",
+   "logo": ""
+  },
+  {
+   "nome": "Comgás",
+   "logo": ""
+  },
+  {
+   "nome": "Decor Colors",
+   "logo": ""
+  },
+  {
+   "nome": "Apaixone Decore",
+   "logo": ""
+  },
+  {
+   "nome": "Talatto Painéis",
+   "logo": ""
+  },
+  {
+   "nome": "Drylevis",
+   "logo": ""
+  },
+  {
+   "nome": "Linha Cristal",
+   "logo": ""
+  },
+  {
+   "nome": "Wanbo",
+   "logo": ""
+  },
+  {
+   "nome": "Redroad",
+   "logo": ""
+  },
+  {
+   "nome": "Box 24x7",
+   "logo": ""
+  },
+  {
+   "nome": "Dola",
+   "logo": ""
+  },
+  {
+   "nome": "Meu Rodapé",
+   "logo": ""
+  },
+  {
+   "nome": "Miss Stone",
+   "logo": ""
+  }
+ ],
+ "nichos": [
+  [
+   "Casa e decoração",
+   "house-line",
+   "Shopee, Magalu, Emma Colchões, Apaixone Decore"
+  ],
+  [
+   "Reforma",
+   "paint-roller",
+   "Decor Colors, Talatto Painéis, Drylevis, Meu Rodapé"
+  ],
+  [
+   "Tecnologia",
+   "device-mobile",
+   "Wanbo, Redroad, Dola"
+  ],
+  [
+   "Moda e joias",
+   "t-shirt",
+   "Shein, Miss Stone"
+  ],
+  [
+   "Limpeza e serviços",
+   "sparkle",
+   "Box 24x7, Linha Cristal, Comgás"
+  ],
+  [
+   "Novos nichos",
+   "plus",
+   "Beleza, alimentação, infantil, pet: estou aberta a conversar"
+  ]
+ ],
+ "mais_visto": {
+  "titulo": "Passei autonivelante em cima da cerâmica",
+  "data": "2026-08-22",
+  "capa": "capas/mais-visto.jpg",
+  "redes": [
+   {
+    "rede": "Instagram",
+    "views": 11486148,
+    "url": "https://www.instagram.com/reel/DcWB5kitpVW/"
+   },
+   {
+    "rede": "TikTok",
+    "views": 6061463,
+    "url": "https://www.tiktok.com/@alinepaivadecora/video/7676879792238611720"
+   }
+  ]
+ }
+}
