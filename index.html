@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/brands.min.css">
 <style>
 @font-face{font-family:Num;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.3.1/files/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:400 500;font-display:swap;unicode-range:U+25,U+2B-2C,U+2E,U+30-39}
-:root{color-scheme:light;--off:#f1eee4;--grei:#dfdbcc;--salvia:#666853;--musgo:#45473a;--terra:#8f4d22;--cafe:#342b24;--creme:#fdf6dd;--ink:#2f2a23;--soft:#655e50;--g:max(6vw,22px)}
+:root{color-scheme:light;--off:#f1eee4;--grei:#dfdbcc;--salvia:#666853;--musgo:#45473a;--terra:#8f4d22;--cafe:#342b24;--creme:#fdf6dd;--ink:#2f2a23;--soft:#544d40;--g:max(6vw,22px)}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:58px}
 body{margin:0;background:var(--off);color:var(--ink);font:16px/1.7 "Instrument Sans Variable",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.d{font-variant-numeric:lining-nums;font-family:Num,Italiana,"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
@@ -159,4 +159,12 @@ $('mc').innerHTML=D.marcas.map(m=>`<li>${m.logo?`<img src="${e(m.logo)}" alt="${
 $('so').innerHTML=R.filter(([,r])=>r.url).map(([i,r])=>`<a href="${u(r.url)}" aria-label="${N[i]}"><i class="fa-brands fa-${I[i]}"></i></a>`).join('');
 $('atu').textContent='Dados do Metricool, atualizados em '+d(D.atualizado)+'.';
 }).catch(x=>{console.error(x);$('per').textContent='Os números não carregaram. Recarregue a página.'});
-}</script></body></html>
+}</script><style>
+/* leitura */
+h2{-webkit-text-stroke:.55px currentColor}
+h3,#dif li b,.ni b,.fm li{font-family:"Instrument Sans Variable",system-ui,sans-serif;font-weight:600;text-transform:none;line-height:1.3;letter-spacing:-.005em}
+.vs h3{font-size:16px}#dif li b{font-size:18px}.ni b{font-size:clamp(19px,2vw,26px)}.fm li{font-size:17px}#dif .dn h3{font-size:clamp(22px,2.3vw,32px);line-height:1.2}
+.vs .v b{-webkit-text-stroke:.4px currentColor}
+@media(min-width:900px){.vs h3{font-size:19px}#dif li b{font-size:19px}}
+</style>
+</body></html>
